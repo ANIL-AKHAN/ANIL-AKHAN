@@ -13,7 +13,8 @@ web uygulamaları, otomasyonlar ve oyun projeleri geliştiriyorum.
 
 [![Junior pozisyonlara açığım](https://img.shields.io/badge/JUNIOR-Pozisyonlara%20A%C3%A7%C4%B1%C4%9F%C4%B1m-1A7F37?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/an%C4%B1l-akhan-296a54254/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ba%C4%9Flant%C4%B1%20Kur-0969DA?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/an%C4%B1l-akhan-296a54254/)
-[![Portföy](https://img.shields.io/badge/Portf%C3%B6y-Projelerimi%20%C4%B0ncele-0C1F33?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ANIL-AKHAN/game-development-portfolio)
+[![Portföy](https://img.shields.io/badge/Portf%C3%B6y-Web%20Demolar%C4%B1n%C4%B1%20A%C3%A7-0C1F33?style=for-the-badge&logo=githubpages&logoColor=white)](https://anil-akhan.github.io/game-development-portfolio/)
+[![Kaynak Kodlar](https://img.shields.io/badge/Kaynak%20Kodlar-Depoyu%20%C4%B0ncele-0C1F33?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ANIL-AKHAN/game-development-portfolio)
 
 </div>
 
@@ -25,7 +26,7 @@ web uygulamaları, otomasyonlar ve oyun projeleri geliştiriyorum.
 🎓 Eğitim       Pamukkale Üniversitesi · Yönetim Bilişim Sistemleri
 💻 Geliştirme   Web uygulamaları, backend ve REST API
 🎮 Oyun sektörü Unity, C#, prototipleme ve modüler geliştirme
-⚙️ Otomasyon    Python ile Excel ve tekrarlanan iş süreçleri
+⚙️ Otomasyon    Python ile tekrarlanan iş süreçleri
 🧠 Çalışma      Yapay zekâ destekli araştırma, geliştirme ve test
 📍 Konum        Denizli, Türkiye
 🔎 Kariyer      Junior web ve oyun geliştirme pozisyonları
@@ -44,7 +45,7 @@ Yazılım geliştirme stajlarıma ek olarak IT destek ve müşteri iletişimi de
 | **Backend geliştirme** | PHP, Laravel, Java, C#/.NET ve REST API |
 | **Web geliştirme** | HTML, CSS, JavaScript, mobil uyumlu arayüzler ve WordPress |
 | **Oyun geliştirme** | Unity, C#, prototipleme, modüler yapı, arayüz ve test süreçleri |
-| **Veri ve otomasyon** | SQL, MSSQL, ilişkisel veri tabanı tasarımı ve Python ile Excel otomasyonu |
+| **Veri ve otomasyon** | SQL, MSSQL, ilişkisel veri tabanı tasarımı ve Python ile otomasyon betikleri |
 | **Yapay zekâ destekli çalışma** | Araştırma, görev planlama, kod geliştirme ve çıktı kontrolü |
 | **Teknik destek** | Son kullanıcı desteği, sorun analizi, kurulum ve talep takibi |
 
@@ -56,73 +57,44 @@ Yazılım geliştirme stajlarıma ek olarak IT destek ve müşteri iletişimi de
 <tr>
 <td width="50%" valign="top">
 
-### 🎮 Oyun Geliştirme Portföyü
+### 🎮 Unity Kaynak Projeleri
 
-**Unity ve web tabanlı geliştirme çalışmaları**
+**Unity ve C# ile geliştirme çalışmaları**
 
-Unity ve web tabanlı geliştirme çalışmalarımın kaynak dosyalarını bir araya getiren portföy deposu.
+Unity ve C# ile geliştirdiğim projelerin kaynak dosyalarını burada paylaşıyorum. Çalışmalarımda modüler yapı, ortak sistemler, arayüz ve test süreçlerine odaklanıyorum.
 
-`Unity` `C#` `JavaScript` `HTML` `CSS`
+`Unity` `C#` `Modular Development`
 
-- Web prototiplerinden Unity projelerine geçiş
+- Bağımsız Unity proje dizinleri
 - Modüler kod ve ortak sistemler
 - Arayüz ve test süreçleri
+- Paket ve proje yapılandırmaları
 
-[**Kaynak deposuna git →**](https://github.com/ANIL-AKHAN/game-development-portfolio)
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 QR Web Uygulaması
-
-**QR kod üzerinden açılan kullanıcı akışı**
-
-YapıMedya stajımda bir sağlık kuruluşu için geliştirdiğim, yorum yönlendirme ve hediye çarkı adımlarını içeren web uygulaması.
-
-`HTML` `CSS` `JavaScript` `Responsive Design`
-
-- Kurumsal görünüme uygun arayüz
-- Mobil ve masaüstü uyumluluğu
-- Yönlendirme ve etkileşim akışları
-- Tarayıcı kontrolleri ve teslim
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ⚙️ Excel Etiket Otomasyonu
-
-**Tekrarlanan dosya hazırlama işlerini otomatikleştirme**
-
-Python betikleriyle Excel etiket şablonlarını çoğalttım ve araştırma tablolarını tek dosyada birleştirdim.
-
-`Python` `Excel` `Automation`
-
-- Şablon ve numara sırasına göre etiket üretimi
-- Sayfa düzeni ve sütun genişliklerinin korunması
-- Birden fazla tablonun birleştirilmesi
-- Çıktıların kontrol edilerek teslim edilmesi
+[**Unity kaynaklarını incele →**](https://github.com/ANIL-AKHAN/game-development-portfolio/tree/main/unity)
 
 </td>
 <td width="50%" valign="top">
 
-### 📦 Market Otomasyon Sistemi
+### 🌐 Oynanabilir Web Prototipleri
 
-**Ürün, stok ve satış süreçlerinin yönetimi**
+**Tarayıcıdan açılan web demoları**
 
-C#/.NET ve MSSQL kullanarak ürün hareketlerini, stok takibini ve satış kayıtlarını yöneten bir uygulama geliştirdim.
+HTML, CSS ve JavaScript ile hazırladığım prototiplere web galerisi üzerinden erişebilir, çalışmaları tarayıcıda deneyebilirsin.
 
-`C#` `.NET` `MSSQL` `SQL`
+`HTML` `CSS` `JavaScript` `Web Prototyping`
 
-- Ürün giriş ve çıkış işlemleri
-- Stok ve satış kayıtları
-- İlişkisel veri tabanı tasarımı
-- CRUD işlemleri ve raporlama
+- Galeri üzerinden doğrudan erişim
+- Etkileşimli web arayüzleri
+- Ortak web kaynakları
+- Kurulum gerektirmeyen tarayıcı erişimi
+
+[**Web demolarını aç →**](https://anil-akhan.github.io/game-development-portfolio/)
 
 </td>
 </tr>
 </table>
+
+Unity bağlantısı Editor ile açılan proje kaynaklarına, web galerisi ise tarayıcıda oynanabilen prototiplere gider.
 
 ---
 
@@ -152,7 +124,6 @@ C#/.NET ve MSSQL kullanarak ürün hareketlerini, stok takibini ve satış kayı
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-0C1F33?style=flat-square&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-9A6700?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-0C1F33?style=flat-square&logo=github&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-1A7F37?style=flat-square&logoColor=white)
 
 ### Yapay Zekâ Destekli Geliştirme
 
@@ -170,9 +141,9 @@ C#/.NET ve MSSQL kullanarak ürün hareketlerini, stok takibini ve satış kayı
 
 30 iş günlük zorunlu stajımda web ve oyun geliştirme, otomasyon, araştırma ve dijital içerik üretimi görevleri üstlendim.
 
-- HTML, CSS ve JavaScript ile QR kod üzerinden açılan web uygulaması geliştirdim.
+- HTML, CSS ve JavaScript ile web uygulaması geliştirdim.
 - Oyun sektörüne yönelik araştırma, prototipleme, Unity ve test çalışmalarında görev aldım.
-- Python ile Excel etiketlerini çoğalttım ve araştırma tablolarını birleştirdim.
+- Python betikleriyle tekrarlanan dosya hazırlama işlerini otomatikleştirdim ve araştırma tablolarını birleştirdim.
 - Pazar ve rakip araştırmalarını raporladım; yapay zekâ araçlarıyla 11 eğitim Reels'i hazırladım.
 
 `Web Development` `Unity` `Python` `Automation` `AI Tools`
@@ -259,7 +230,8 @@ Bu alanlarda junior pozisyonlara ve proje iş birliklerine açığım.<br>
 <br>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%C4%B0leti%C5%9Fime%20Ge%C3%A7-0969DA?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/an%C4%B1l-akhan-296a54254/)
-[![Portföy](https://img.shields.io/badge/Portf%C3%B6y-Kaynak%20Kodlar-0C1F33?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ANIL-AKHAN/game-development-portfolio)
+[![Portföy](https://img.shields.io/badge/Portf%C3%B6y-Web%20Galerisi-0C1F33?style=for-the-badge&logo=githubpages&logoColor=white)](https://anil-akhan.github.io/game-development-portfolio/)
+[![Kaynak Kodlar](https://img.shields.io/badge/Kaynak%20Kodlar-Depoyu%20%C4%B0ncele-0C1F33?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ANIL-AKHAN/game-development-portfolio)
 [![GitHub](https://img.shields.io/badge/GitHub-T%C3%BCm%20Depolar-0C1F33?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ANIL-AKHAN?tab=repositories)
 
 </div>
