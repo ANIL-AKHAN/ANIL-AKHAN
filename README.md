@@ -2,7 +2,7 @@
 
 # Merhaba, ben Anıl Akhan 👋
 
-### Web ve Oyun Geliştirici · Yönetim Bilişim Sistemleri
+### Web ve Oyun Geliştirici · Backend ve Otomasyon
 
 **Web Development · Game Development · Automation · AI-Assisted Development**
 
