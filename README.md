@@ -220,15 +220,11 @@ C#/.NET ve MSSQL kullanarak ürün hareketlerini, stok takibini ve satış kayı
 
 Bir işe başlarken kullanıcı ihtiyacını ve beklenen çıktıyı netleştiriyorum. Çalışmayı küçük modüllere ayırıyor; prototip, geliştirme ve test adımlarını takip ediyorum. Yapay zekâ araçlarından aldığım çıktıları uygulamaya uygunlukları açısından kontrol ediyorum.
 
-```mermaid
-flowchart LR
-    A[İhtiyacı Anla] --> B[Araştır]
-    B --> C[Prototip Oluştur]
-    C --> D[Modüler Geliştir]
-    D --> E[Test Et]
-    E --> F[İyileştir]
-    F --> D
-```
+<div align="center">
+
+**İhtiyaç** → **Araştırma** → **Prototip** → **Geliştirme** → **Test** → **İyileştirme**
+
+</div>
 
 ---
 
